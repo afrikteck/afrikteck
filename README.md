@@ -8,6 +8,7 @@ Développeur et administrateur systèmes basé au Gabon. Je publie ici mes appli
 |---|---|---|
 | [afrikteck](https://github.com/afrikteck/afrikteck) | Dépôt de profil GitHub — ce README affiché sur la page d'accueil du profil | Markdown |
 | [AIYBBloc](https://github.com/afrikteck/AIYBBloc) | Extension Firefox/Chromium qui masque les vidéos YouTube générées ou modifiées par IA (label officiel, chaînes vérifiées, filtres dynamiques) | JavaScript |
+| [docker-sur-debian](https://github.com/afrikteck/docker-sur-debian) | Installer Docker Engine (CE officiel) + Compose v2 sur une Debian 12/13 (script automatique + tutoriel) | Shell |
 | [firefox-fr-spellcheck-linux](https://github.com/afrikteck/firefox-fr-spellcheck-linux) | Correctif : Firefox sous Linux ne voit plus le dictionnaire français (hunspell), tous les mots sont soulignés en rouge | Shell |
 | [kubernetes-production-lab](https://github.com/afrikteck/kubernetes-production-lab) | Laboratoire Kubernetes en production | Shell |
 | [luminosite](https://github.com/afrikteck/luminosite) | Réglage de la luminosité des écrans sous Linux/X11 (CLI xrandr + interface GTK3) | Python |
