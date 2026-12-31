@@ -1,4 +1,4 @@
-# AfriTeck
+# AfrikTeck
 
 Développeur et administrateur systèmes basé au Gabon. Je publie ici mes applications, outils et guides autour d'Android, Linux, des réseaux et de l'auto-hébergement.
 
