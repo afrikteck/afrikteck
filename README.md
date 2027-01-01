@@ -10,6 +10,7 @@ Développeur et administrateur systèmes basé au Gabon. Je publie ici mes appli
 | [AIYBBloc](https://github.com/afrikteck/AIYBBloc) | Extension Firefox/Chromium qui masque les vidéos YouTube générées ou modifiées par IA (label officiel, chaînes vérifiées, filtres dynamiques) | JavaScript |
 | [docker-sur-debian](https://github.com/afrikteck/docker-sur-debian) | Installer Docker Engine (CE officiel) + Compose v2 sur une Debian 12/13 (script automatique + tutoriel) | Shell |
 | [firefox-fr-spellcheck-linux](https://github.com/afrikteck/firefox-fr-spellcheck-linux) | Correctif : Firefox sous Linux ne voit plus le dictionnaire français (hunspell), tous les mots sont soulignés en rouge | Shell |
+| [firefox-fullscreen-controls-fix](https://github.com/afrikteck/firefox-fullscreen-controls-fix) | Correctif : la barre de contrôles reste visible en plein écran sous Firefox (sélecteur CSS `:fullscreen` / `:-webkit-full-screen` invalide) | CSS |
 | [kubernetes-production-lab](https://github.com/afrikteck/kubernetes-production-lab) | Laboratoire Kubernetes en production | Shell |
 | [luminosite](https://github.com/afrikteck/luminosite) | Réglage de la luminosité des écrans sous Linux/X11 (CLI xrandr + interface GTK3) | Python |
 | [micro-traite](https://github.com/afrikteck/micro-traite) | Micro virtuel PipeWire : RNNoise + égaliseur + compresseur + limiteur avec interface GTK | Python |
